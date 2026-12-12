@@ -1,0 +1,64 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "[Unspecified1]": {},
+    "[Unspecified2]": {}
+  },
+  "title": "10.7910/dvn/8fov1j",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001560",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001560",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/sdata.2018.110",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "sizes": [
+    "47.08 GB (321 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".json",
+    ".tsv"
+  ],
+  "description": "A MEG dataset converted to the Brain Imaging Data Structure (BIDS) format with MNE-BIDS. The original data are deposited on Harvard Dataverse and released under a CC0 license. The README gives only references to the BIDS conversion tools and the MEG-BIDS specification, with no further details on the experiment.",
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "MNE-BIDS"
+    }
+  ],
+  "source_hash": "d05f90a16e003f317d174500a9524827a8fae78e7639ab1f59999998a8df7620"
+}
