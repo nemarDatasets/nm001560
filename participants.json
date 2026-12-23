@@ -1,6 +1,6 @@
 {
     "participant_id": {
-        "Description": "Unique participant identifier"
+        "Description": "Block label: one of the 16 blocks of one participant, not a participant"
     },
     "age": {
         "Description": "Age of the participant at time of testing",
@@ -29,5 +29,8 @@
     "height": {
         "Description": "Body height of the participant",
         "Units": "m"
+    },
+    "participant": {
+        "Description": "Participant the block was recorded from, numbered 1-20 in label order (not the authors' numbering): blocks with one digitisation (coordsystem.json HeadCoilCoordinates and AnatomicalLandmarkCoordinates, digitised once per participant before testing, Sorensen et al. 2024) and one acquisition date (scans.tsv)"
     }
 }
