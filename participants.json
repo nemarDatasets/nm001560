@@ -1,6 +1,6 @@
 {
     "participant_id": {
-        "Description": "Block label: one of the 16 blocks of one participant, not a participant"
+        "Description": "Unique participant identifier"
     },
     "age": {
         "Description": "Age of the participant at time of testing",

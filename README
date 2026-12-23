@@ -1,5 +1,5 @@
-Participants
-------------
+Participants (added in 1.0.0)
+-----------------------------
 Each `sub-*` label is one block, not a participant: the 320 labels are 20 participants x 16 blocks (Sorensen et al. 2024, https://doi.org/10.3758/s13423-024-02511-6). Labels sub-(16k+1) to sub-(16k+16) share one digitisation (`coordsystem.json`) and one acquisition date (`scans.tsv`); `participants.tsv` `participant` numbers them 1-20 in label order (receipt: `code/receipts/2026-12-23_participant-mapping.md`).
 
 References
