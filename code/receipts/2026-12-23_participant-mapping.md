@@ -3,7 +3,7 @@
 **Claim.** Each `sub-*` label of nm001560 is one block, not a participant. Labels sub-(16k+1) to sub-(16k+16) share one digitisation and one acquisition date, and no two groups share either: 20 groups of 16 blocks, matching the paper's 20 participants and 16 blocks. `participants.tsv` `participant` numbers the groups 1-20 in label order.
 
 **Source.**
-- nm001560 `main` b688ebe1a3ec8a3a845f1fdd0415d45448375643: every `sub-*/meg/*_coordsystem.json` (`HeadCoilCoordinates`, `AnatomicalLandmarkCoordinates`: nasion, preauricular points and the 4 HPI coils), every `sub-*/sub-*_scans.tsv` (`acq_time`) and the git-annex key of every `.fif`. No annexed content was read. PR commit ec58749: `participants.tsv` with the new column; it changes no other file read here.
+- nm001560 `main` b688ebe1a3ec8a3a845f1fdd0415d45448375643: every `sub-*/meg/*_coordsystem.json` (`HeadCoilCoordinates`, `AnatomicalLandmarkCoordinates`: nasion, preauricular points and the 4 HPI coils), every `sub-*/sub-*_scans.tsv` (`acq_time`) and the git-annex key of every `.fif`. No annexed content was read. Read at PR commit 0bb0b80 (`participants.tsv` with the new column; the PR changes no other file read here).
 - Sorensen et al. 2024, Psychon Bull Rev, https://doi.org/10.3758/s13423-024-02511-6 (open access, PMC11680662), Methods: "Twenty subjects (14 female) ... participated"; "Stimuli were presented in 16 blocks"; "Prior to the testing, the locations of anatomical landmarks (nasion, and left and right preauricular points), four head-position indicator (HPI) coils, the EEG electrodes, and over 100 additional surface points on the scalp were digitized".
 - Harvard Dataverse 10.7910/DVN/8FOV1J (the deposit named in `SourceDatasets`) answered HTTP 403 on 2026-12-23 and was not read; the authors' participant numbers are therefore not known.
 
@@ -15,7 +15,7 @@
 **Result** (script output):
 
 ```
-nm001560 HEAD: ec58749d53c21ef6eb3d31b26354b725d81bf432 | origin/main: b688ebe1a3ec8a3a845f1fdd0415d45448375643
+nm001560 HEAD: 0bb0b80798f85e4972f171c30e41f5c8ecab0573 | origin/main: b688ebe1a3ec8a3a845f1fdd0415d45448375643
 labels 320, distinct .fif annex keys 320, distinct acquisition times 320
 distinct digitisations 20, distinct acquisition dates 20
 digitisations spanning one date: 20/20; dates with one digitisation: 20/20
