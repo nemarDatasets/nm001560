@@ -1,0 +1,3 @@
+1.0.0	2026-12-26
+    - Grouped blocks by participant and ordered runs by acquisition time. Removed scan timestamps and corrected task, reference and instrument metadata.
+    - Documented the derivative scope, dataset citation, license and ethics approval.

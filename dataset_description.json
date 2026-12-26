@@ -1,12 +1,15 @@
 {
-  "Name": "10.7910/dvn/8fov1j",
+  "Name": "Replication Data for Gang Effects Study",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
-    "[Unspecified1]",
-    "[Unspecified2]"
+    "Gow, David"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Source preprocessing",
+      "Description": "Continuous MEG and EEG with a 50 Hz low-pass cutoff reported in the channel metadata."
+    },
     {
       "Name": "MNE-BIDS",
       "Version": "0.21.0",
@@ -16,7 +19,16 @@
   "License": "CC0-1.0",
   "SourceDatasets": [
     {
-      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/8FOV1J"
+      "DOI": "10.7910/DVN/8FOV1J",
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/8FOV1J&version=1.0",
+      "Version": "1.0"
     }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Human participation was approved by the Human Subjects Review Board, and all procedures were conducted in compliance with the principles for ethical research established by the Declaration of Helsinki."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3758/s13423-024-02511-6"
   ]
 }
