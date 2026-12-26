@@ -1,18 +1,31 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "10.7910/dvn/8fov1j",
+  "description": "BIDS-formatted magnetoencephalography (MEG) data from the Harvard Dataverse deposit 'Replication Data for Gang Effects Study' (doi:10.7910/DVN/8FOV1J; Gow et al., 2024), converted to BIDS with MNE-BIDS. The recordings are stored as FIF files with JSON and TSV sidecar metadata, following the MEG-BIDS specification. The original deposit provides replication data for the Gang Effects Study.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
-  "title": "10.7910/dvn/8fov1j",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "meg"
+  "keywords": [
+    {
+      "term": "magnetoencephalography"
+    },
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Gang Effects Study"
+    },
+    {
+      "term": "replication data"
+    },
+    {
+      "term": "BIDS"
+    }
   ],
-  "resource_type_specific": "MEG Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm001560",
@@ -33,7 +46,17 @@
       "identifier": "10.1038/sdata.2018.110",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.7910/DVN/8FOV1J",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
+  "modalities": [
+    "meg"
   ],
   "sizes": [
     "47.08 GB (321 files)"
@@ -43,22 +66,5 @@
     ".json",
     ".tsv"
   ],
-  "description": "A MEG dataset converted to the Brain Imaging Data Structure (BIDS) format with MNE-BIDS. The original data are deposited on Harvard Dataverse and released under a CC0 license. The README gives only references to the BIDS conversion tools and the MEG-BIDS specification, with no further details on the experiment.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "BIDS"
-    },
-    {
-      "term": "MNE-BIDS"
-    }
-  ],
-  "source_hash": "d05f90a16e003f317d174500a9524827a8fae78e7639ab1f59999998a8df7620"
+  "source_hash": "a8cd24c16b7b522e6e76ea79414e0b124820e539009e2b45452ce4cfe2ec3d38"
 }
