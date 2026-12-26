@@ -1,8 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Replication Data for Gang Effects Study",
-  "description": "A BIDS-formatted derivative of simultaneous MEG and EEG recordings from 20 participants performing an auditory lexical decision task (word versus nonword judgment), with 16 blocks per participant. The 320 continuous FIF recordings were acquired on a MEGIN Vectorview system with 306 MEG and 70 EEG channels. The data were converted from a Harvard Dataverse deposit associated with a study of neural representation of phonological wordform in temporal cortex.",
+  "description": "A BIDS-formatted derivative of continuous simultaneous MEG and EEG recordings from 20 participants performing an auditory lexical decision task (word versus nonword judgment), with 16 blocks per participant. Data were recorded on a MEGIN Vectorview system with 306 MEG and 70 EEG channels, plus EOG, ECG and trigger channels. It converts the electrophysiology recordings from the Harvard Dataverse replication deposit for a study of gang effects and phonological wordform representation.",
+  "methods_description": "Simultaneous MEG (306 channels) and EEG (70 channels, nose reference) were acquired on a MEGIN Vectorview system at 1,000 Hz while participants listened to spoken stimuli and made word/nonword keypress responses across 16 blocks. Channel metadata list 0.1 and 50 Hz cutoffs, and the data were converted to BIDS with MNE-BIDS.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,10 +23,7 @@
       "term": "auditory word recognition"
     },
     {
-      "term": "phonological wordform"
-    },
-    {
-      "term": "speech perception"
+      "term": "phonology"
     },
     {
       "term": "Magnetoencephalography",
@@ -67,7 +65,7 @@
     {
       "identifier": "10.3758/s13423-024-02511-6",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -76,7 +74,7 @@
     "meg"
   ],
   "sizes": [
-    "47.08 GB (321 files)"
+    "94.16 GB (641 files)"
   ],
   "formats": [
     ".fif",
@@ -84,6 +82,5 @@
     ".md",
     ".tsv"
   ],
-  "methods_description": "Simultaneous MEG (306 channels) and EEG (70 channels, nose reference) were recorded with a MEGIN Vectorview system at 1,000 Hz, with additional EOG, ECG and trigger channels. Participants listened to spoken stimuli and responded by keypress across 16 blocks. Channel metadata report 0.1 and 50 Hz cutoffs. Data were converted to BIDS with MNE-BIDS.",
-  "source_hash": "2a828712f5e1acd4f88e11b2ade16ff93d166982830420fbac6e7d82ba75894d"
+  "source_hash": "c7806be87fa7455c6872c4cf4f7e901f417e5d3212244534554eeb8224c68176"
 }
