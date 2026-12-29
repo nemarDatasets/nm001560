@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for Gang Effects Study",
-  "description": "A BIDS derivative containing 320 continuous simultaneous MEG and EEG recordings (FIF format) from 20 participants performing an auditory lexical decision task, with 16 blocks per participant. The data were recorded on a MEGIN Vectorview system with 306 MEG and 70 EEG channels. They were converted from the Harvard Dataverse replication deposit for a study of neural representation of phonological wordform in temporal cortex.",
-  "methods_description": "Simultaneous MEG (306 channels) and EEG (70 channels, nose reference) were acquired on a MEGIN Vectorview system, plus two EOG, one ECG and three trigger channels. Participants listened to spoken stimuli and made word versus nonword judgments by keypress. Signals were acquired at 1000 Hz; the source paper reports a 330 Hz acquisition low-pass filter. The deposited continuous recordings retain the 1000 Hz sampling rate, and their channel metadata list a separate 0.1-50 Hz passband, consistent with the paper's description of low-pass filtering before epoch extraction.",
+  "description": "This derivative dataset provides 320 continuous FIF recordings of simultaneous MEG and EEG from 20 participants performing an auditory lexical decision task (word versus nonword judgment). Each participant completed 16 blocks while listening to spoken stimuli and responding by keypress. It is a BIDS conversion of the Harvard Dataverse replication data for a study of neural representation of phonological wordform in temporal cortex.",
+  "methods_description": "Data were acquired with a MEGIN Vectorview system (306 MEG channels, 70 EEG channels referenced to a nose electrode, plus EOG, ECG and trigger channels) at 1,000 Hz. Deposited continuous signals retain the 1,000 Hz sampling rate, with MEG channel metadata giving cutoffs of 0.1 and 50 Hz. Recordings were converted to BIDS with MNE-BIDS, and an automated signal-quality report is included.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,16 +17,23 @@
       "term": "EEG"
     },
     {
-      "term": "auditory lexical decision"
+      "term": "lexical decision"
     },
     {
-      "term": "phonological wordform"
+      "term": "auditory word recognition"
     },
     {
-      "term": "speech perception"
+      "term": "phonology"
     },
     {
-      "term": "temporal cortex"
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -67,7 +74,7 @@
     "meg"
   ],
   "sizes": [
-    "141 GB (961 files)"
+    "47.08 GB (321 files)"
   ],
   "formats": [
     ".fif",
@@ -76,5 +83,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "94e789edb6e451beeddf0f53b34f068b7dd9a3e0ec2a1a8d7b209ec9ba2a9e58"
+  "source_hash": "987ca0edbac458cd6b3ab10018bb8c2d8d933ad072fddaea4c34290c92945837"
 }
