@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001560-blue)](https://doi.org/10.82901/nemar.nm001560)
+
 # Replication Data for Gang Effects Study
 
 This derivative contains 320 continuous FIF recordings of simultaneous MEG and EEG from 20 participants performing an auditory lexical decision task. Each participant completed 16 blocks.
